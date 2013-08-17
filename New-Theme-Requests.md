@@ -1,31 +1,54 @@
+## Design, Layout, Appearance
 * Larger fonts
-* Fixed layout width
+* Fixed layout width [Although a fixed layout width would address too-long lines of text making it hard to visually track, instead I suggest a max-width for the main content area so that content may still be read on mobile devices without horizontally scrolling. @stevepiercy]
 * Better readability
 * Title navigation trick (what is this?  reference or example?)
 * Use serif font-face for narrative or "body" text.
-* Use monospace font-face for code sample.
+* Use monospace font-face for code sample block and inline code.
+* Inline code should have more distinctive style, a la GitHub, in order to visually pick out technical terms, e.g. ``None``.
 * Code samples with code coloring/highlighting, a la pygments.
-* Make code block easily selectable and copyable.
+* Make code block easily selectable and copyable.  Do not prepend shell commands with a prompt, e.g. "$" and ">", because it makes it harder to select the line without the prompt.
 * Make headings use font-weight:bold, and a different font-face than body text.
+* Lesser headings `h2`, `h3`, etc., should have both a smaller font size and some other visual indication of their lesser-ness, e.g., slightly lighter tone.
 * Contrast is not black/white, e.g., grey on white, or dark grey on light grey.
+* Add CSS markup to make Next/Previous links more noticeable.  See [Issue #2](https://github.com/Pylons/pylons_sphinx_theme/issues/2).
+* Provide better navigation context.  Often it is difficult to determine where one is located within the documentation (am I in Introductory, Narrative, Tutorials?).  Navigation provides links only to the Next and Previous topics instead of all topics.  Implementations include (see LassoGuide in References below):
+  * full breadcrumb
+  * collapsable site navigation that goes deep and wide
+* No curly/typographer quotes.  Straight quotes only.
+* Prettier tables that are flexible width.
+* Large images scale automatically.
+* Definition list style, term should bold (`<dl><dt><dd>`)
+* Pay close attention to line-height when inserting code blocks into `<li>`.  Example of bad line-height: [Windows Using Python 2](http://pyramid.readthedocs.org/en/latest/narr/install.html#windows-using-python-2)
 
-## For Sphinx doc authors
+## For Sphinx doc authors (Pyramid Documentation Author Style Guide)
+* Enhance the style guide with [conventions](http://pyramid.readthedocs.org/en/latest/conventions.html)
 * th {font-weight: bold}  (It rarely makes sense for it not to be.)
 * Gridded table class; e.g., table.grid, table.grid th, table.grid td {border: solid 1px}
 * Smaller font option (e.g., a CSS class for small fonts)
+* Blocks of programming code must include the language, e.g.:
+
+    .. code-block:: python
+        :linenos:
+
+* Shell commands must use `.. code-block:: text` and not have any extraneous markup.  No prompts.
+* In code blocks line numbers are optional, although they should be included for 5 or more lines of programming code.
+* Screenshots and images should be no larger than NxM pixels.  If a larger image is necessary, then markup should be added for a lightbox.
 
 ## Docutils admonitions
 
-Only a few admonition types have distinct styles in the Sphinx theme, which makes the other types useles and forces you to use an inappropriate type. All of them should have a left margin at minimum. Suggestions:
+Only a few admonition types have distinct styles in the Sphinx theme, which makes the other types useless and forces you to use an inappropriate type. All of them should have a left margin at minimum. Suggestions:
 
-* note: least severe, so just a box outline.
-* tip, hint: a subtle, friendly-looking style, not attention-grabbing. Perhaps a colored background and icon.
-* attention, caution, important, warning: more attention-grabbing style. Definitely a colored background.
-* danger, error: even more attention-grabbing, severe looking.
+* note: least severe, so just a box outline.  pencil icon?
+* tip, hint, info: a subtle, friendly-looking style, not attention-grabbing. Perhaps a colored background and icon.  blue is an appropriate color.
+* attention, caution, important, warning: more attention-grabbing style. Definitely a colored background.  yellow is an appropriate color.
+* danger, error: even more attention-grabbing, severe looking.  red is an appropriate color.
 * admonition: this is not precisely defined, so maybe just indent left without a box
+* where do sidebars fit into this?
 
 ## References
 1. http://baymard.com/blog/line-length-readability
 2. http://blog.fawny.org/2005/09/21/measures/
-3. A pretty good base for CSS3 is Normalize.  HTML5Boilerplate switched from Eric Meyer's reset.css to use Normalize.  http://necolas.github.com/normalize.css/
+3. A pretty good base for CSS3 is Normalize.  HTML5Boilerplate switched from Eric Meyer's reset.css to use Normalize.  http://necolas.github.com/normalize.css/  [BIG +1 on Normalize over reset.css, as it makes troubleshooting CSS vastly easier.  @stevepiercy]
 4. Docutils admonitions: http://docutils.sourceforge.net/docs/ref/rst/directives.html#admonitions
+5. Example of a heavily customized Sphinx theme which may have some of the features ennumerated above [LassoGuide](http://lassoguide.com/)
