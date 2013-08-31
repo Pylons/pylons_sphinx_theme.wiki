@@ -15,6 +15,7 @@
 * Provide better navigation context.  Often it is difficult to determine where one is located within the documentation (am I in Introductory, Narrative, Tutorials?).  Navigation provides links only to the Next and Previous topics instead of all topics.  Implementations include (see LassoGuide in References below):
   * full breadcrumb
   * collapsable site navigation that goes deep and wide
+* Add CSS markup to distinguish external vs. internal links by setting `externalrefs = True` and adding CSS http://sphinx-doc.org/theming.html?highlight=externalrefs
 * No curly/typographer quotes.  Straight quotes only.
 * Prettier tables that are flexible width.
 * Large images scale automatically.
