@@ -40,10 +40,10 @@
 
 Only a few admonition types have distinct styles in the Sphinx theme, which makes the other types useless and forces you to use an inappropriate type. All of them should have a left margin at minimum. Suggestions:
 
-* note: least severe, so just a box outline.  pencil icon?
-* tip, hint, info: a subtle, friendly-looking style, not attention-grabbing. Perhaps a colored background and icon.  blue is an appropriate color.
-* attention, caution, important, warning: more attention-grabbing style. Definitely a colored background.  yellow is an appropriate color.
-* danger, error: even more attention-grabbing, severe looking.  red is an appropriate color.
+* note: least severe, so just a box outline.  pencil or notepad icon?
+* tip, hint, info: a subtle, friendly-looking style, not attention-grabbing. Perhaps a colored background and icon.  white on blue is an appropriate color.  lower case "i".
+* attention, caution, important, warning: more attention-grabbing style. Definitely a colored background.  black on yellow is an appropriate color.
+* danger, error: even more attention-grabbing, severe looking.  white on red is an appropriate color.
 * admonition: this is not precisely defined, so maybe just indent left without a box
 * where do sidebars fit into this?
 
