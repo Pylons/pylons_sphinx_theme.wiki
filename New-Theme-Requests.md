@@ -69,4 +69,5 @@ Only a few admonition types have distinct styles in the Sphinx theme, which make
 3. A pretty good base for CSS3 is Normalize.  HTML5Boilerplate switched from Eric Meyer's reset.css to use Normalize.  http://necolas.github.com/normalize.css/  [BIG +1 on Normalize over reset.css, as it makes troubleshooting CSS vastly easier.  @stevepiercy]
 4. Sphinx paragraph-level markup: http://sphinx-doc.org/markup/para.html
 5. Docutils admonitions: http://docutils.sourceforge.net/docs/ref/rst/directives.html#admonitions
+6. Pocoo's Style Guide (really good example): http://flask.pocoo.org/docs/styleguide/
 6. Example of a heavily customized Sphinx theme which may have some of the features enumerated above [LassoGuide](http://lassoguide.com/)
