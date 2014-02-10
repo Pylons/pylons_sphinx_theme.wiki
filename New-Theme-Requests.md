@@ -36,14 +36,30 @@
 * In code blocks line numbers are optional, although they should be included for 5 or more lines of programming code.
 * Screenshots and images should be no larger than NxM pixels.  If a larger image is necessary, then markup should be added for a lightbox.
 
-## Docutils admonitions
+## Docutils admonitions/Sphinx paragraph-level markup
 
-Only a few admonition types have distinct styles in the Sphinx theme, which makes the other types useless and forces you to use an inappropriate type. All of them should have a left margin at minimum. Suggestions:
+Only a few admonition types have distinct styles in the Sphinx theme, which makes the other types useless and forces you to use an inappropriate type. All of them should have a left margin at minimum. The following suggestions come from [Sphinx documentation](http://sphinx-doc.org/markup/para.html).
 
 * note: least severe, so just a box outline.  pencil or notepad icon?
 * tip, hint, info: a subtle, friendly-looking style, not attention-grabbing. Perhaps a colored background and icon.  white on blue is an appropriate color.  lower case "i".
 * attention, caution, important, warning: more attention-grabbing style. Definitely a colored background.  black on yellow is an appropriate color.
 * danger, error: even more attention-grabbing, severe looking.  white on red is an appropriate color.
+* deprecated, versionadded, versionchanged: syntax for these admonitions is a little peculiar.  The admonition should be on the first line followed by a version number.  The second and subsequent lines should be indented, but there should be no vertical space between the first and second lines.  Examples of .rst markup and rendered HTML content follow.
+```
+    # rst
+    .. deprecated:: 1.5
+        Use :meth:`pyramid.request.Request.has_permission` instead.
+
+    # HTML
+    <div class="deprecated">
+        <p><span class="versionmodified">Deprecated since version 1.5: </span>
+        Use <a class="reference internal" href="request.html#pyramid.request.Request.has_permission"
+            title="pyramid.request.Request.has_permission">
+        <tt class="xref py py-meth docutils literal">
+        <span class="pre">pyramid.request.Request.has_permission()
+        </span></tt></a> instead.</p>
+    </div>
+```
 * admonition: this is not precisely defined, so maybe just indent left without a box
 * where do sidebars fit into this?
 
@@ -51,5 +67,6 @@ Only a few admonition types have distinct styles in the Sphinx theme, which make
 1. http://baymard.com/blog/line-length-readability
 2. http://blog.fawny.org/2005/09/21/measures/
 3. A pretty good base for CSS3 is Normalize.  HTML5Boilerplate switched from Eric Meyer's reset.css to use Normalize.  http://necolas.github.com/normalize.css/  [BIG +1 on Normalize over reset.css, as it makes troubleshooting CSS vastly easier.  @stevepiercy]
-4. Docutils admonitions: http://docutils.sourceforge.net/docs/ref/rst/directives.html#admonitions
-5. Example of a heavily customized Sphinx theme which may have some of the features ennumerated above [LassoGuide](http://lassoguide.com/)
+4. Sphinx paragraph-level markup: http://sphinx-doc.org/markup/para.html
+5. Docutils admonitions: http://docutils.sourceforge.net/docs/ref/rst/directives.html#admonitions
+6. Example of a heavily customized Sphinx theme which may have some of the features enumerated above [LassoGuide](http://lassoguide.com/)
