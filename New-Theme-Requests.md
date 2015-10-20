@@ -63,6 +63,12 @@ Only a few admonition types have distinct styles in the Sphinx theme, which make
 * admonition: this is not precisely defined, so maybe just indent left without a box
 * where do sidebars fit into this?  Sidebars in HTML markup often do not align with the content they reference, so the intended context is lost. Additionally code samples get squished and require horizontal scrolling. Example of both scenarios: http://docs.pylonsproject.org/projects/pyramid/en/master/narr/templates.html#debugging-templates To resolve this issue, I'd suggest using HTML styles that keep the sidebar within the flow of the page.
 
+## Example Themes
+
+* https://github.com/snide/sphinx_rtd_theme
+* https://github.com/bitprophet/alabaster
+* https://github.com/ryan-roemer/sphinx-bootstrap-theme
+
 ## References
 1. http://baymard.com/blog/line-length-readability
 2. http://blog.fawny.org/2005/09/21/measures/
