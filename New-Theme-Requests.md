@@ -21,6 +21,7 @@
 * Large images scale automatically.
 * Definition list style, term should bold (`<dl><dt><dd>`)
 * Pay close attention to line-height when inserting code blocks into `<li>`.  Example of bad line-height: [Windows Using Python 2](http://pyramid.readthedocs.org/en/latest/narr/install.html#windows-using-python-2)
+* Edit Me on GitHub banner enlarges at browser width <800px. Hide at smaller resolutions. See https://github.com/Pylons/pyramid/issues/2365
 
 ## For Sphinx doc authors (Pyramid Documentation Author Style Guide)
 * Enhance the style guide with [conventions](http://pyramid.readthedocs.org/en/latest/conventions.html)
