@@ -24,6 +24,7 @@
 * Edit Me on GitHub banner enlarges at browser width <800px. Hide at smaller resolutions. See https://github.com/Pylons/pyramid/issues/2365
 
 ## For Sphinx doc authors (Pyramid Documentation Author Style Guide)
+* Add metadata admonition directives, such as `description`.
 * Enhance the style guide with [conventions](http://pyramid.readthedocs.org/en/latest/conventions.html)
 * th {font-weight: bold}  (It rarely makes sense for it not to be.)
 * Gridded table class; e.g., table.grid, table.grid th, table.grid td {border: solid 1px}
