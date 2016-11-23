@@ -70,6 +70,7 @@ Only a few admonition types have distinct styles in the Sphinx theme, which make
 * https://github.com/snide/sphinx_rtd_theme
 * https://github.com/bitprophet/alabaster
 * https://github.com/ryan-roemer/sphinx-bootstrap-theme
+* http://pythonhosted.org/cloud_sptheme/  (used by passlib, with modified color schemes)
 
 ## References
 1. http://baymard.com/blog/line-length-readability
