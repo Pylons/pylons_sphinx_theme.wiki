@@ -7,7 +7,6 @@
 * Use monospace font-face for code sample block and inline code.
 * Inline code should have more distinctive style, a la GitHub, in order to visually pick out technical terms, e.g. ``None``.
 * Code samples with code coloring/highlighting, a la pygments.
-* Make code block easily selectable and copyable.  Do not prepend shell commands with a prompt, e.g. "$" and ">", because it makes it harder to select the line without the prompt.
 * Make headings use font-weight:bold, and a different font-face than body text.
 * Lesser headings `h2`, `h3`, etc., should have both a smaller font size and some other visual indication of their lesser-ness, e.g., slightly lighter tone.
 * Contrast is not black/white, e.g., grey on white, or dark grey on light grey.
@@ -34,7 +33,6 @@
     .. code-block:: python
         :linenos:
 
-* Shell commands must use `.. code-block:: text` and not have any extraneous markup.  No prompts.
 * In code blocks line numbers are optional, although they should be included for 5 or more lines of programming code.
 * Screenshots and images should be no larger than NxM pixels.  If a larger image is necessary, then markup should be added for a lightbox.
 
